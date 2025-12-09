@@ -1,2 +1,2 @@
 # Python-Projects
-A simple text game used as a gameboard for my first project.
+A simple text game on a gameboard for my first project.
